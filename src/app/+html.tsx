@@ -16,12 +16,6 @@ export default function Root({ children }: PropsWithChildren) {
           content="Little Lights helps children enjoy the Bible with illustrated stories they can read along with, games, coloring, family prayer and a thank-you journal."
         />
         <meta name="theme-color" content="#114C88" />
-        {/* Google AdSense. Every ad unit must have data-tag-for-age-treatment="1" (COPPA). */}
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8809349846108777"
-          crossOrigin="anonymous"
-        />
         <ScrollViewStyleReset />
         {headNodes}
       </head>
