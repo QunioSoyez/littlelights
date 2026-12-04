@@ -1,0 +1,8 @@
+# robots.txt for https://littlelights.live
+# Allow everything except Expo's developer route list and the visitor-only journal page.
+User-agent: *
+Allow: /
+Disallow: /_sitemap
+Disallow: /journal
+
+Sitemap: https://littlelights.live/sitemap.xml
