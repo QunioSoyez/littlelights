@@ -16,6 +16,9 @@ export default function Root({ children }: PropsWithChildren) {
           content="Little Lights helps children enjoy the Bible with illustrated stories they can read along with, games, coloring, family prayer and a thank-you journal."
         />
         <meta name="theme-color" content="#114C88" />
+        {/* Counterscale visitor tracker. No integrity hash on purpose: tracker.js changes on every Counterscale upgrade. */}
+        {/* nosemgrep: html.security.audit.missing-integrity.missing-integrity */}
+        <script id="counterscale-script" data-site-id="littlelights" src="https://stats.michaelbarnes.xyz/tracker.js" defer />
         <ScrollViewStyleReset />
         {headNodes}
       </head>
